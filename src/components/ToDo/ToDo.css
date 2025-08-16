@@ -1,0 +1,175 @@
+/* ===== Pink Light UI for your TodoList (plain colors, girly palette) ===== */
+
+body {
+  font-family: "Quicksand", ui-sans-serif, system-ui, sans-serif;
+  line-height: 1.5;
+          /* texto principal */
+}
+
+/* ===== Main container (.card) ===== */
+.card {
+  width: min(760px, 95vw);
+  margin-inline: auto;
+  background: #ffe6f0;              /* panel principal */
+  border: 1px solid #f5c4d8;        /* borde suave rosa */
+  border-radius: 16px;
+  padding: 22px;
+  box-shadow: 0 6px 20px rgba(255, 92, 168, 0.15);
+}
+
+/* Header */
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+.row h1 {
+  margin: 0;
+  font-size: 22px;        /* un poco más grande */
+  color: #ff5ca8;         /* rosa acento */
+  letter-spacing: 0.3px;
+}
+
+/* ===== Filter section (más visible) ===== */
+.filter {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  margin-bottom: 14px;
+  background: #ffb3d9;    /* rosa más oscuro para resaltar */
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #f09cc9;
+}
+.label {
+  font-size: 16px;        /* texto más grande */
+  font-weight: 700;
+  color: #5a3b4b;
+  margin: 0 0 6px 2px;
+}
+.select {
+  appearance: none;
+  width: 190px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid #f5c4d8;
+  background: #fff5fa;    /* panel claro para contraste dentro del filtro */
+  color: #5a3b4b;
+  font-size: 15px;
+  outline: none;
+  transition: 0.15s ease;
+}
+.select:focus {
+  box-shadow: 0 0 0 3px rgba(255, 92, 168, 0.25);
+  border-color: #ff5ca8;
+}
+
+/* ===== FORM AS A CARD ===== */
+.form {
+  display: grid;
+  gap: 12px;
+  background: #fff5fa;     /* tarjeta del formulario */
+  border: 1px solid #f5c4d8;
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 6px 20px rgba(255, 92, 168, 0.15);
+  margin-bottom: 16px;
+}
+.input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #f5c4d8;
+  background: #ffffff;
+  color: #5a3b4b;
+  font-size: 15px;
+  outline: none;
+  transition: 0.15s ease;
+}
+.input::placeholder {
+  color: #b57a94;
+}
+.input:focus {
+  box-shadow: 0 0 0 3px rgba(255, 92, 168, 0.25);
+  border-color: #ff5ca8;
+}
+.btn {
+  width: max-content;
+  padding: 10px 16px;
+  border-radius: 12px;
+  border: 1px solid transparent;
+  background: #ff5ca8;  /* botón rosa */
+  color: #ffffff;
+  font-size: 15px;
+  cursor: pointer;
+  transition: transform 0.12s ease, filter 0.12s ease;
+}
+.btn:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.06);
+}
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+.btn.danger {
+  background: #ff6b8b;  /* rosa/rojo suave para delete */
+}
+
+/* ===== Task list ===== */
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 10px;
+}
+.item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #f5c4d8;
+  background: #ffffff;
+}
+.title {
+  flex: 1;
+  font-size: 15px;
+}
+
+/* ===== Priority badges (paleta girly distinta) ===== */
+.badge {
+  text-transform: capitalize;
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+}
+
+/* Low - lavanda pastel */
+.badge.low {
+  background: #f3e1ff;  /* lavanda suave */
+  color: #7d4fa3;       /* púrpura medio */
+}
+
+/* Medium - rosado melón */
+.badge.medium {
+  background: #ffe0eb;  /* rosado pastel */
+  color: #c24d7f;       /* rosa fuerte */
+}
+
+/* High - coral rosado */
+.badge.high {
+  background: #ffd8d2;  /* coral pastel */
+  color: #b84d4d;       /* coral oscuro */
+}
+
+/* ===== Helper text ===== */
+.tip {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #a66d84;
+}
